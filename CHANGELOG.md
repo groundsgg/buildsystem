@@ -1,5 +1,18 @@
 # Changelog
 
+## [4.3.0-grounds.16](https://github.com/groundsgg/buildsystem/compare/v4.2.1-grounds.16...v4.3.0-grounds.16) (2026-11-28)
+
+
+### Features
+
+* **buildsystem:** report dialogue derive diagnostics ([eaa0943](https://github.com/groundsgg/buildsystem/commit/eaa094399e6538861e7d54cbbe66143983d4b573))
+* **buildsystem:** report dialogue validation for map uploads ([b442338](https://github.com/groundsgg/buildsystem/commit/b442338c86f3cab85ea420d9490ccb52c42e023c))
+
+
+### Bug Fixes
+
+* **buildsystem:** distinguish static story validation in player feedback ([bdca124](https://github.com/groundsgg/buildsystem/commit/bdca1244343d76f98b52a7ffdb34ab005a00e5d8))
+
 ## [4.2.1-grounds.16](https://github.com/groundsgg/buildsystem/compare/v4.2.0-grounds.16...v4.2.1-grounds.16) (2026-11-11)
 
 

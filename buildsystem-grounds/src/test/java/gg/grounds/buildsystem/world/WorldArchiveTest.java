@@ -168,10 +168,13 @@ class WorldArchiveTest {
     }
 
     @Test
-    void pullPushPreservesDialogueSourcesAndDropsOnlyDerivedManifest() throws IOException {
+    void pullPushPreservesDialogueAndCinematicSourcesAndDropsOnlyDerivedManifest() throws IOException {
         List<String> sources = List.of(
                 "scene.json",
                 "dialogues/mechanic.json",
+                "cinematics/intro.json",
+                "cinematics/paths/terrace.json",
+                "cinematics/sequences/storm.json",
                 "dialogues/nested/other.json",
                 "texts/de.json",
                 "texts/en.json",

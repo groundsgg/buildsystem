@@ -28,6 +28,7 @@ dependencies {
     // The server API is compileOnly, so its Gson is absent at test runtime. The MockBukkit-matched
     // version, matching buildsystem-core — see libs.versions.toml.
     testImplementation(libs.papertest)
+    testImplementation("gg.grounds:cinematic-editor:0.8.0")
     testImplementation(project(":buildsystem-api"))
     testImplementation("gg.grounds:plugin-scene-editor-common:0.1.0") { isTransitive = false }
     testImplementation(platform(libs.junit.bom))
